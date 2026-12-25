@@ -1,0 +1,16 @@
+#include <windows.h>
+1 ICON "app.ico"
+1 RT_MANIFEST "app.manifest"
+10 RCDATA "data.txt"
+11 RCDATA "rus.traineddata"
+12 RCDATA "eng.traineddata"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILETYPE VFT_APP
+{ BLOCK "StringFileInfo" { BLOCK "040904B0" {
+ VALUE "FileDescription", "Screen search in document"
+ VALUE "FileVersion", "1.0"
+ VALUE "ProductName", "ScreenSearch"
+ VALUE "OriginalFilename", "ScreenSearch.exe" } }
+ BLOCK "VarFileInfo" { VALUE "Translation", 0x409, 1200 } }
